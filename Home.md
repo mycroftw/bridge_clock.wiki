@@ -10,6 +10,8 @@ If you desire, you can set up a shortcut on your desktop or taskbar so you don't
 
 ### Main screen
 
+### Settings screen
+
 ### Basic operation
 This clock is designed to be "start and go", as intuitive as possible for directors who have used a bridge clock before.  With just setting "number of rounds and the round length" you can run a game:
 - Start the program
